@@ -1,2 +1,11 @@
 # Daughter
-For my daughter
+
+자녀 모바일 기기 관리 앱 기획/개발 저장소입니다.
+
+## 문서
+- 기능 명세(MVP): `docs/mobile-parental-control-spec-ko.md`
+
+## 핵심 목표
+- 앱별 일일 사용량 리포트(최근 31일)
+- 앱별 일일 사용 제한 및 제한 도달 시 차단
+- 비밀번호 기반 부모 인증(최초 설정/변경 포함)
